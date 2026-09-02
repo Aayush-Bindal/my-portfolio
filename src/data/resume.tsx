@@ -260,7 +260,7 @@ export const DATA = {
         },
         {
           type: "Download",
-          href: "https://nutriai-pwa.vercel.app/",
+          href: "https://app-nutriai.vercel.app/",
           icon: <Icons.download className="size-3" />,
         },
       ],
