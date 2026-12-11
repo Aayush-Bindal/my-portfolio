@@ -159,6 +159,29 @@ export const DATA = {
   ],
   projects: [
     {
+      title: "Saanjh – Sunset Colour Forecast",
+      href: "https://saanjh.aayushbindal.me/",
+      dates: "Dec 2026",
+      active: true,
+      description:
+        "Built an installable web app that forecasts sunset colour across India. It combines Open-Meteo forecasts with solar geometry and cloud cover toward the horizon to estimate a heuristic 0–100 colour index. Explore live forecasts, replay past sunsets using archived forecasts, or try offline samples.",
+      technologies: ["JavaScript", "Python", "Open-Meteo", "PWA"],
+      links: [
+        {
+          type: "Website",
+          href: "https://saanjh.aayushbindal.me/",
+          icon: <Icons.globe className="size-3" />,
+        },
+        {
+          type: "Source",
+          href: "https://github.com/Aayush-Bindal/lastlight",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "/images/projects/saanjh.webp",
+      video: "",
+    },
+    {
       title: "DragVerse - Edge AI Robotics Platform",
       href: "https://drag-verse-beta.vercel.app/",
       dates: "Jul 2026",
