@@ -283,7 +283,7 @@ export const DATA = {
         },
         {
           type: "Download",
-          href: "https://app-nutriai.vercel.app/",
+          href: "https://nutriai.aayushbindal.me/",
           icon: <Icons.download className="size-3" />,
         },
       ],
@@ -388,31 +388,31 @@ export const DATA = {
       image: "/images/projects/malaria.png",
       video: "",
     },
-        {
-      title: "CS50 Finance",
-      href: "https://github.com/Aayush-Bindal/CS50-finance",
-      dates: "Dec 2024 - Jan 2025",
-      active: true,
-      description:
-        "Developed a full-stack web application simulating real-time stock trading using Python Flask framework. The application enables users to register accounts, look up current stock prices via API integration, buy and sell stocks with virtual currency, and maintain transaction history.",
-      technologies: [
-        "Python",
-        "Flask",
-        "Sqlite",
-        "Jinja",
-        "JavaScript",
-      ],
-      links: [
-        {
-          type: "Source",
-          href: "https://github.com/Aayush-Bindal/CS50-finance",
-          icon: <Icons.github className="size-3" />,
-        },
-      ],
-      image: "/images/projects/images.png",
-      video:
-        "",
-    },
+    //     {
+    //   title: "CS50 Finance",
+    //   href: "https://github.com/Aayush-Bindal/CS50-finance",
+    //   dates: "Dec 2024 - Jan 2025",
+    //   active: true,
+    //   description:
+    //     "Developed a full-stack web application simulating real-time stock trading using Python Flask framework. The application enables users to register accounts, look up current stock prices via API integration, buy and sell stocks with virtual currency, and maintain transaction history.",
+    //   technologies: [
+    //     "Python",
+    //     "Flask",
+    //     "Sqlite",
+    //     "Jinja",
+    //     "JavaScript",
+    //   ],
+    //   links: [
+    //     {
+    //       type: "Source",
+    //       href: "https://github.com/Aayush-Bindal/CS50-finance",
+    //       icon: <Icons.github className="size-3" />,
+    //     },
+    //   ],
+    //   image: "/images/projects/images.png",
+    //   video:
+    //     "",
+    // },
   ],
   hackathons: [
     {
